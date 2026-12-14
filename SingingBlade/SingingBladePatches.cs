@@ -1,5 +1,6 @@
 using System;
 using HarmonyLib;
+using Kingmaker.Blueprints.Items.Weapons;
 using Kingmaker.Blueprints.JsonSystem;
 using Kingmaker.Localization;
 using Kingmaker.Localization.Shared;
@@ -10,6 +11,7 @@ using Kingmaker.EntitySystem.Entities;
 using Kingmaker.UnitLogic;
 using Kingmaker.UnitLogic.Commands;
 using Kingmaker.UnitLogic.Commands.Base;
+using UnityEngine;
 
 namespace SingingBlade
 {
@@ -46,9 +48,10 @@ namespace SingingBlade
                 return;
             }
 
-            // Подписки боевого конвейера включаем только если блюпринты собрались:
-            // без них способности «Дотянуться до звёзд» всё равно не на что ссылаться.
+            // Подписки боевого конвейера и размещения клинка в мире включаем только если
+            // блюпринты собрались: без них способностям и диалогу не на что ссылаться.
             ReachForStars.Subscribe();
+            PlantedSwordShrine.Subscribe();
         }
     }
 
@@ -118,6 +121,94 @@ namespace SingingBlade
             if (__result == null) return;
 
             SingingBladeLocalization.Apply(__result, locale);
+        }
+    }
+
+    // Рантайм-инъекция собственных 3D-префабов Поющего клинка и его ножен.
+    // ВАЖНО: патчим именно НЕ-generic геттеры WeaponVisualParameters.Model и
+    // WeaponVisualParameters.SheathModel, а НЕ WeakResourceLink<GameObject>.Load:
+    // в Mono generic-классы со ссылочными типами делят одно нативное тело метода
+    // (Mono Generic Sharing), и патч WeakResourceLink<GameObject>.Load ломает
+    // WeakResourceLink<Sprite> (портреты, экраны загрузки) и WeakResourceLink<TextAsset>
+    // (навмеши локаций). Здесь же перехват касается строго одного объекта WeaponVisuals.
+    [HarmonyPatch(typeof(WeaponVisualParameters), nameof(WeaponVisualParameters.Model), MethodType.Getter)]
+    public static class WeaponVisualParameters_Model_Patch
+    {
+        public static bool Prefix(WeaponVisualParameters __instance, ref GameObject __result)
+        {
+            if (!Main.Enabled || !ReferenceEquals(__instance, SingingBladeBlueprints.WeaponVisuals))
+            {
+                return true;
+            }
+
+            try
+            {
+                if (ModModels.TryResolveWeapon(out var prefab) && prefab != null)
+                {
+                    __result = prefab;
+                    return false;
+                }
+            }
+            catch (Exception e)
+            {
+                Main.LogError("WeaponVisualParameters.Model prefix", e);
+            }
+
+            return true;
+        }
+    }
+
+    [HarmonyPatch(typeof(WeaponVisualParameters), nameof(WeaponVisualParameters.SheathModel), MethodType.Getter)]
+    public static class WeaponVisualParameters_SheathModel_Patch
+    {
+        public static bool Prefix(WeaponVisualParameters __instance, ref GameObject __result)
+        {
+            if (!Main.Enabled || !ReferenceEquals(__instance, SingingBladeBlueprints.WeaponVisuals))
+            {
+                return true;
+            }
+
+            try
+            {
+                if (ModModels.TryResolveSheath(out var prefab) && prefab != null)
+                {
+                    __result = prefab;
+                    return false;
+                }
+            }
+            catch (Exception e)
+            {
+                Main.LogError("WeaponVisualParameters.SheathModel prefix", e);
+            }
+
+            return true;
+        }
+    }
+
+    [HarmonyPatch(typeof(WeaponVisualParameters), nameof(WeaponVisualParameters.BeltModel), MethodType.Getter)]
+    public static class WeaponVisualParameters_BeltModel_Patch
+    {
+        public static bool Prefix(WeaponVisualParameters __instance, ref GameObject __result)
+        {
+            if (!Main.Enabled || !ReferenceEquals(__instance, SingingBladeBlueprints.WeaponVisuals))
+            {
+                return true;
+            }
+
+            try
+            {
+                if (ModModels.TryResolveBelt(out var prefab) && prefab != null)
+                {
+                    __result = prefab;
+                    return false;
+                }
+            }
+            catch (Exception e)
+            {
+                Main.LogError("WeaponVisualParameters.BeltModel prefix", e);
+            }
+
+            return true;
         }
     }
 }

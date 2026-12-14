@@ -150,7 +150,7 @@ namespace SingingBlade
             Reflect.Set(buff, "m_DisplayName", SingingBladeLocalization.CreateString(empowered ? L.SongBuffEmpoweredName : L.SongBuffName));
             Reflect.Set(buff, "m_Description", SingingBladeLocalization.CreateString(empowered ? L.SongBuffEmpoweredDescription : L.SongBuffDescription));
             Reflect.Set(buff, "m_DescriptionShort", new LocalizedString());
-            Reflect.Set(buff, "m_Icon", FactIcon(Guids.InspireCourageToggleAbility, ModIcons.Song));
+            Reflect.Set(buff, "m_Icon", FactIcon(Guids.InspireCourageToggleAbility, empowered ? ModIcons.SongEmpowered : ModIcons.Song));
             // Скромная вспышка на самом получателе песни. Кольцо-ауреоль сюда вешать НЕЛЬЗЯ:
             // FxOnStart спавнится на владельце баффа (Buff.TrySpawnParticleEffect ->
             // FxHelper.SpawnFxOnUnit(prefab, Owner.Unit.View)), а этот бафф получает каждый

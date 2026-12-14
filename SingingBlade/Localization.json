@@ -1,4 +1,4 @@
-﻿{
+{
   "LocalizedStrings": [
     {
       "Key": "SingingBlade.Item.Name",
@@ -11,8 +11,8 @@
       "Key": "SingingBlade.Item.Description",
       "SimpleName": "SingingBlade.Item.Description",
       "ProcessTemplates": false,
-      "ruRU": "Скимитар пиратского капитана Ирвен, в сталь которого вплетён чужой голос и воля хозяйки, та её часть, сияла ярче тысячи звёзд. Точный удар обрывает фехтование и превращает его в танец: клинок чертит в воздухе фигуру, рассечённый воздух не успевает сомкнуться за лезвием и звенит ему вслед. Если владелец удержит рисунок движения ({g|Encyclopedia:Check}проверка{/g} {g|Encyclopedia:Mobility}Подвижности{/g}, {g|Encyclopedia:DC}сложность{/g} 40, не чаще раза за {g|Encyclopedia:Combat_Round}раунд{/g}), этот звон сложится в боевую мелодию, и союзники поблизости услышат её прежде, чем поймут, откуда она. Если магус в этот раунд вплёл в удар {g|Encyclopedia:Spell}заклинание{/g} через Боевое заклинание или Заклинательный удар, песнь звучит громче.",
-      "enGB": "The scimitar of the pirate captain Irven, with another's voice woven into its steel and with it that part of its mistress which knew how to stop being a captain for an hour a day. A true strike cuts the fencing short and turns it into a dance: the blade draws a figure in the air, and the parted air never quite closes behind the edge, but rings after it. If the wielder holds the figure of the movement ({g|Encyclopedia:Mobility}Mobility{/g} {g|Encyclopedia:Check}check{/g}, {g|Encyclopedia:DC}DC{/g} 40, no more than once per {g|Encyclopedia:Combat_Round}round{/g}), that ringing gathers into a battle melody, and nearby allies hear it before they understand where it comes from. If the magus wove a {g|Encyclopedia:Spell}spell{/g} into this strike via Spell Combat or Spellstrike this round, the song rings louder."
+      "ruRU": "Скимитар пиратского капитана Ирвен, в сталь которого вплетены чужой голос из Элизиума и та тихая часть самой хозяйки, что знала, как не быть капитаном и просто уснуть на коленях. Точный удар обрывает фехтование и превращает его в танец: клинок чертит в воздухе фигуру, рассечённый воздух не успевает сомкнуться за лезвием и звенит ему вслед. Если владелец удержит рисунок движения ({g|Encyclopedia:Check}проверка{/g} {g|Encyclopedia:Mobility}Подвижности{/g}, {g|Encyclopedia:DC}сложность{/g} 40, не чаще раза за {g|Encyclopedia:Combat_Round}раунд{/g}), этот звон сложится в боевую мелодию, и союзники поблизости услышат её прежде, чем поймут, откуда она. Если магус в этот раунд вплёл в удар {g|Encyclopedia:Spell}заклинание{/g} через Боевое заклинание или Заклинательный удар, песнь звучит громче.",
+      "enGB": "The scimitar of the pirate captain Irven, with another's voice from Elysium woven into its steel, and with it that quiet part of its mistress which knew how to stop being a captain and simply fall asleep on someone's knees. A true strike cuts the fencing short and turns it into a dance: the blade draws a figure in the air, and the parted air never quite closes behind the edge, but rings after it. If the wielder holds the figure of the movement ({g|Encyclopedia:Mobility}Mobility{/g} {g|Encyclopedia:Check}check{/g}, {g|Encyclopedia:DC}DC{/g} 40, no more than once per {g|Encyclopedia:Combat_Round}round{/g}), that ringing gathers into a battle melody, and nearby allies hear it before they understand where it comes from. If the magus wove a {g|Encyclopedia:Spell}spell{/g} into this strike via Spell Combat or Spellstrike this round, the song rings louder."
     },
     {
       "Key": "SingingBlade.Ability.Name",
@@ -95,8 +95,8 @@
       "Key": "SingingBlade.Enchantment.Description",
       "SimpleName": "SingingBlade.Enchantment.Description",
       "ProcessTemplates": false,
-      "ruRU": "Всякий раз, когда держащий этот скимитар подтверждает {g|Encyclopedia:Critical}критический удар{/g}, лезвие тянет руку дальше замаха — в поворот, в круг, в танец, — и владелец совершает {g|Encyclopedia:Check}проверку{/g} {g|Encyclopedia:Mobility}Подвижности{/g} ({g|Encyclopedia:DC}сложность{/g} 40, не чаще раза за {g|Encyclopedia:Combat_Round}раунд{/g}). При успехе он не разрывает этот рисунок: клинок чертит в воздухе полную фигуру, рассечённые слои воздуха трогают друг друга, как струны, и в дрожи стали просыпается голос, вплетённый в неё на палубе, где кончилось дыхание Ирвен.",
-      "enGB": "Whenever the wielder of this scimitar confirms a {g|Encyclopedia:Critical}critical hit{/g}, the edge pulls the hand on past the swing — into a turn, a circle, a dance — and the wielder makes a {g|Encyclopedia:Mobility}Mobility{/g} {g|Encyclopedia:Check}check{/g} ({g|Encyclopedia:DC}DC{/g} 40, no more than once per {g|Encyclopedia:Combat_Round}round{/g}). On a success they do not break the figure: the blade draws it whole in the air, the parted layers of air touch one another like strings, and in the tremor of the steel there wakes the voice that was woven into it on the deck where Irven's breathing ended."
+      "ruRU": "Всякий раз, когда держащий этот скимитар подтверждает {g|Encyclopedia:Critical}критический удар{/g}, лезвие тянет руку дальше замаха — в поворот, в круг, в танец, — и владелец совершает {g|Encyclopedia:Check}проверку{/g} {g|Encyclopedia:Mobility}Подвижности{/g} ({g|Encyclopedia:DC}сложность{/g} 40, не чаще раза за {g|Encyclopedia:Combat_Round}раунд{/g}). При успехе он не разрывает этот рисунок: клинок чертит в воздухе полную фигуру, рассечённые слои воздуха трогают друг друга, как струны, и в дрожи стали просыпается голос, вплетённый в неё на чёрном берегу в океане Ишиар, где кончилось дыхание Ирвен.",
+      "enGB": "Whenever the wielder of this scimitar confirms a {g|Encyclopedia:Critical}critical hit{/g}, the edge pulls the hand on past the swing — into a turn, a circle, a dance — and the wielder makes a {g|Encyclopedia:Mobility}Mobility{/g} {g|Encyclopedia:Check}check{/g} ({g|Encyclopedia:DC}DC{/g} 40, no more than once per {g|Encyclopedia:Combat_Round}round{/g}). On a success they do not break the figure: the blade draws it whole in the air, the parted layers of air touch one another like strings, and in the tremor of the steel there wakes the voice that was woven into it on the black shore in the Ishiar Ocean where Irven's breathing ended."
     },
     {
       "Key": "SingingBlade.Item.FlavorText",
@@ -118,6 +118,449 @@
       "ProcessTemplates": false,
       "ruRU": "В любое существо, по которому был нанесён {g|Encyclopedia:Critical}критический удар{/g} этим скимитаром или {g|Encyclopedia:NaturalAttack}естественной атакой{/g} держащего его в руках, бьёт молния, как от {g|Encyclopedia:Spell}заклинания{/g} {g|SpellsCallLightningStorm}вызов грозы{/g} ({g|Encyclopedia:Dice}5d6{/g} {g|Encyclopedia:Damage}урона{/g}, {g|Encyclopedia:Saving_Throw}спасбросок реакции{/g} со {g|Encyclopedia:DC}сложностью{/g} 24 уменьшает вдвое).\n\nВсе {g|Encyclopedia:NaturalAttack}естественные атаки{/g} держащего этот скимитар и его дракона получают свойства {g|EnhancementThundering}грохочущее{/g} и {g|EnhancementShocking}грозовое{/g}: {g|Encyclopedia:Dice}1d6{/g} звукового и {g|Encyclopedia:Dice}1d6{/g} {g|Encyclopedia:Energy_Damage}электрического урона{/g}. Если держащий совершил Первое вознесение по пути {g|azata}азаты{/g}, звуковой и электрический урон его атак увеличивается до {g|Encyclopedia:Dice}1d10{/g}; атаки его дракона наносят 1d10 всегда.\n\nГроза молчит, пока клинок ведёт заклинание: при активной способности «Дотянуться до звёзд» молния на критическом ударе не бьёт.\n\nНебо, рассечённое клинком, отвечает громом — и {g|Elysium}Элизиум{/g} смеётся вместе с ним.",
       "enGB": "Any creature dealt a {g|Encyclopedia:Critical}critical hit{/g} by this scimitar, or by a {g|Encyclopedia:NaturalAttack}natural attack{/g} of the one holding it, is struck by lightning as from the {g|SpellsCallLightningStorm}call lightning storm{/g} {g|Encyclopedia:Spell}spell{/g} ({g|Encyclopedia:Dice}5d6{/g} {g|Encyclopedia:Damage}damage{/g}, {g|Encyclopedia:Saving_Throw}Reflex save{/g} {g|Encyclopedia:DC}DC{/g} 24 halves).\n\nAll {g|Encyclopedia:NaturalAttack}natural attacks{/g} of the one holding this scimitar and of their dragon gain the {g|EnhancementThundering}thundering{/g} and {g|EnhancementShocking}shock{/g} properties: {g|Encyclopedia:Dice}1d6{/g} sonic and {g|Encyclopedia:Dice}1d6{/g} {g|Encyclopedia:Energy_Damage}electricity damage{/g}. If the wielder has undergone the First Ascension along the {g|azata}azata{/g} path, the sonic and electricity damage of their attacks increases to {g|Encyclopedia:Dice}1d10{/g}; their dragon's attacks always deal 1d10.\n\nThe storm keeps silent while the blade is carrying a spell: with Reach for the Stars active, no lightning strikes on a critical hit.\n\nThe sky, cut open by the blade, answers with thunder — and {g|Elysium}Elysium{/g} laughs along with it."
+    }
+    ,
+    {
+      "Key": "SingingBlade.FindDialog.CueIntro",
+      "SimpleName": "SingingBlade.FindDialog.CueIntro",
+      "ProcessTemplates": false,
+      "ruRU": "В чёрный вулканический камень воткнут изогнутый скимитар. Его сталь темна, словно мокрый базальт со дна Ишиара, а гарда выкована в виде распахнутых золотых крыльев с аметистом в самом сердце. Рядом на полу лежат потёртые тёмно-синие ножны, расшитые серебряными созвездиями и тугой рыжей перевязью у устья.",
+      "enGB": "A curved scimitar stands planted blade-first into the dark volcanic rock. Its steel is as dark as wet basalt from the floor of the Ishiar, while its crossguard is forged into sweeping golden wings cradling an amethyst at its heart. Beside it on the stone lies a salt-worn midnight-blue scabbard stitched with silver constellations and bound near the throat with a thick fox-red braid."
+    },
+    {
+      "Key": "SingingBlade.FindDialog.CueIntroPart2",
+      "SimpleName": "SingingBlade.FindDialog.CueIntroPart2",
+      "ProcessTemplates": false,
+      "ruRU": "Едва вы подходите ближе, в жарком, пропахшем серой воздухе пещеры пробегает странная, прохладная дрожь — будто кто-то тихо задел натянутую струну и замер, прислушиваясь к вашему шагу.",
+      "enGB": "The moment you draw near, a cool tremor ripples through the sulfur-heavy air of the cavern — as though someone had brushed a taut string and held their breath, listening to your footsteps."
+    },
+    {
+      "Key": "SingingBlade.FindDialog.CueArcanaSuccess",
+      "SimpleName": "SingingBlade.FindDialog.CueArcanaSuccess",
+      "ProcessTemplates": false,
+      "ruRU": "Вы вглядываетесь в глубокую кузнечную гравировку вдоль дола. Это не орнамент — это партитура, оборванная на полутакте. Сталь когда-то несла древнее проклятие немоты, но кто-то вплёл в неё живой голос из Элизиума — и проклятие перевернулось: теперь молчит даривший, а сталь поёт.",
+      "enGB": "You study the deep chiseled engraving running down the fuller. It is no mere ornament — it is a musical score broken off mid-measure. The steel once bore an ancient curse of silence, yet someone wove a living voice from Elysium into the metal, turning the curse inside out: the giver fell mute, and the steel began to sing."
+    },
+    {
+      "Key": "SingingBlade.FindDialog.CueArcanaSuccessPart2",
+      "SimpleName": "SingingBlade.FindDialog.CueArcanaSuccessPart2",
+      "ProcessTemplates": false,
+      "ruRU": "Вышивка на ножнах сделана грубой парусной иглой, семью разными нитями — и у самого устья вплетены тонкие рыжие волоски, слишком живые для обычной пряжи.",
+      "enGB": "The scabbard was stitched with a coarse sailmaker's needle using seven different threads — and woven right into the mouth are fine auburn hairs, far too vivid to be ordinary yarn."
+    },
+    {
+      "Key": "SingingBlade.FindDialog.CueArcanaFail",
+      "SimpleName": "SingingBlade.FindDialog.CueArcanaFail",
+      "ProcessTemplates": false,
+      "ruRU": "Тёмный дамаск поглощает отблески лавы, и тонкая насечка на лезвии ускользает от взгляда. Вы чувствуете лишь странное противоречие: в этом клинке сплелись тяжесть Бездны и нечто чистое, грозовое, совсем нездешнее — и оно терпеливо ждёт, когда чья-то ладонь ляжет на рукоять.",
+      "enGB": "The dark Damascus steel drinks in the cavern's glow, and the fine markings along the fuller elude your scrutiny. You sense only a strange contradiction: Abyssal weight bound together with something clean, stormy, and wholly un-Abyssal — waiting patiently for a hand to close around the hilt."
+    },
+    {
+      "Key": "SingingBlade.FindDialog.CueScabbard",
+      "SimpleName": "SingingBlade.FindDialog.CueScabbard",
+      "ProcessTemplates": false,
+      "ruRU": "Стоит пальцам коснуться рыжей вышивки у устья ножен, как жар шахт на мгновение отступает. В ушах возникает шум далёкого тёмного прибоя и тихое, ровное дыхание — словно кто-то устало уснул на коленях под скрип корабельных снастей.",
+      "enGB": "The instant your fingers brush the fox-red embroidery at the mouth of the scabbard, the cavern's heat falls away. For a heartbeat you hear the wash of a distant black tide and quiet, even breathing — as though someone had fallen asleep on your knees beneath the creak of a ship's rigging."
+    },
+    {
+      "Key": "SingingBlade.FindDialog.CueScabbardPart2",
+      "SimpleName": "SingingBlade.FindDialog.CueScabbardPart2",
+      "ProcessTemplates": false,
+      "ruRU": "Видение тает так же внезапно, как пришло, оставляя лишь одно ясное ощущение: ножны не держат этот клинок. Они его ждут.",
+      "enGB": "The vision fades as suddenly as it came, leaving one clear certainty behind: the scabbard does not hold this blade. It waits for it."
+    },
+    {
+      "Key": "SingingBlade.FindDialog.CueScabbardKitsune",
+      "SimpleName": "SingingBlade.FindDialog.CueScabbardKitsune",
+      "ProcessTemplates": false,
+      "ruRU": "И ещё кое-что, чего не заметил бы чужак: когда вы опускаете взгляд на устье ножен, ваш чуткий лисий нюх и глаз мгновенно узнают тонкие рыжие волоски, вшитые поверх кожи. Это не пряжа и не звериный мех с базара — это шерсть другой кицунэ, состриженная с хвоста и уложенная стежок к стежку, как последнее признание.",
+      "enGB": "And something more, which an outsider would never catch: as you look down at the mouth of the scabbard, your keen kitsune senses immediately recognize the fine auburn hairs stitched across the leather. That is neither dyed yarn nor market peltry — it is the fur of another kitsune, sheared from a tail and sewn hair by hair like a final confession."
+    },
+    {
+      "Key": "SingingBlade.FindDialog.CueAzata",
+      "SimpleName": "SingingBlade.FindDialog.CueAzata",
+      "ProcessTemplates": false,
+      "ruRU": "Знакомый ветер Элизиума откликается в вашей груди прежде, чем вы успеваете коснуться металла. В тихой дрожи клинка слышится не просто магия — обрывок элизийской грозовой песни, пропетый не небу, а кому-то одному, и оставленный здесь с разжатыми пальцами.",
+      "enGB": "A familiar wind of Elysium answers in your chest before your fingers even reach the steel. Within the blade's faint tremor lies more than magic — a fragment of an Elysian storm-song, sung not to the open sky, but for one soul alone, and left behind with unclenched fingers."
+    },
+    {
+      "Key": "SingingBlade.FindDialog.CueAzataPart2",
+      "SimpleName": "SingingBlade.FindDialog.CueAzataPart2",
+      "ProcessTemplates": false,
+      "ruRU": "Клинок будто узнаёт вас — и мелодия в стали звучит чуть увереннее.",
+      "enGB": "The scimitar seems to recognize you, and the quiet hum in the steel swells with sudden warmth."
+    },
+    {
+      "Key": "SingingBlade.FindDialog.CueClaim",
+      "SimpleName": "SingingBlade.FindDialog.CueClaim",
+      "ProcessTemplates": false,
+      "ruRU": "Скимитар выходит из камня неожиданно легко. Рассечённый воздух не успевает сомкнуться за лезвием и отвечает чистой, протяжной нотой, эхом уходящей под своды пещеры. Когда звон стихает, вы подбираете звёздные ножны — и чувствуете, как в ладони едва заметно бьётся проснувшаяся песня.",
+      "enGB": "The scimitar slides free of the stone with startling ease. The parted air rings behind the edge in a single clear, lingering note that echoes beneath the cavern vault. As the chime fades, you gather up the star-stitched scabbard — and feel the awakened song pulsing softly against your palm."
+    },
+    {
+      "Key": "SingingBlade.FindDialog.AnswerArcana",
+      "SimpleName": "SingingBlade.FindDialog.AnswerArcana",
+      "ProcessTemplates": false,
+      "ruRU": "Внимательно осмотреть гравировку на клинке и вышивку на ножнах.",
+      "enGB": "Examine the engravings along the blade and the stitching on the scabbard closely."
+    },
+    {
+      "Key": "SingingBlade.FindDialog.AnswerScabbard",
+      "SimpleName": "SingingBlade.FindDialog.AnswerScabbard",
+      "ProcessTemplates": false,
+      "ruRU": "Осмотреть ножны и коснуться рыжей вышивки у самого устья.",
+      "enGB": "Inspect the scabbard and brush your fingers over the fox-red embroidery at its mouth."
+    },
+    {
+      "Key": "SingingBlade.FindDialog.AnswerAzata",
+      "SimpleName": "SingingBlade.FindDialog.AnswerAzata",
+      "ProcessTemplates": false,
+      "ruRU": "Прислушаться к отголоску Элизиума, звучащему в стали.",
+      "enGB": "Listen closely to the echo of Elysium humming within the steel."
+    },
+    {
+      "Key": "SingingBlade.FindDialog.AnswerPull",
+      "SimpleName": "SingingBlade.FindDialog.AnswerPull",
+      "ProcessTemplates": false,
+      "ruRU": "Обхватить рукоять и вытащить Поющий клинок из камня.",
+      "enGB": "Grip the hilt and pull the Singing Blade from the stone."
+    },
+    {
+      "Key": "SingingBlade.FindDialog.AnswerLeave",
+      "SimpleName": "SingingBlade.FindDialog.AnswerLeave",
+      "ProcessTemplates": false,
+      "ruRU": "Пока оставить клинок в камне.",
+      "enGB": "Leave the blade in the stone for now."
+    }
+    ,
+    {
+      "Key": "SingingBlade.Innkeeper.AnswerAskRumor",
+      "SimpleName": "SingingBlade.Innkeeper.AnswerAskRumor",
+      "ProcessTemplates": false,
+      "ruRU": "\"Говорят, мимо твоей стойки не проходит ни один стоящий слух. Слышал что-нибудь о редких артефактах?\"",
+      "enGB": "\"Word is no decent rumor ever slips past your bar. Heard anything about rare artifacts?\""
+    },
+    {
+      "Key": "SingingBlade.Innkeeper.CueOffer",
+      "SimpleName": "SingingBlade.Innkeeper.CueOffer",
+      "ProcessTemplates": false,
+      "ruRU": "{n}Бургаз лениво протирает кружку тряпкой, от которой стекло становится только мутнее, и хитро щурит единственный глаз.{/n} \"Редкий артефакт? В Нижнем городе всякий ищет что-нибудь диковинное и смертоносное — желательно чужое и желательно даром. Есть у меня свежая весть как раз про одну занятную вещицу\".",
+      "enGB": "{n}Burgaz lazily wipes a mug with a rag that only leaves it cloudier, squinting at you with his lone eye.{/n} \"A rare artifact? Everybody in the Lower City is hunting for something wondrous and lethal — preferably someone else's, and preferably free. I happen to have fresh word about one truly curious piece of work.\""
+    },
+    {
+      "Key": "SingingBlade.Innkeeper.CueOfferPart2",
+      "SimpleName": "SingingBlade.Innkeeper.CueOfferPart2",
+      "ProcessTemplates": false,
+      "ruRU": "\"Только торговать слухами напрямую здесь не принято — стены с ушами. Зато никто не запретит тебе просто заказать у меня пять кружек фирменной выпивки. Пятьсот золотых за всё — сущая ерунда за такое отборное пойло. А уж если за стойкой, пока ты пьёшь, я вдруг припомню одну любопытную байку… так это просто светская беседа\".",
+      "enGB": "\"Course, selling rumors straight out is bad for business around here — walls have ears. Nobody can stop you from simply ordering five mugs of my house special, though. Five hundred gold for the lot — a steal for such fine rotgut. And if I just happen to recall an interesting tale while you drink at my bar… well, that's just polite conversation.\""
+    },
+    {
+      "Key": "SingingBlade.Innkeeper.AnswerPay",
+      "SimpleName": "SingingBlade.Innkeeper.AnswerPay",
+      "ProcessTemplates": false,
+      "ruRU": "[Заплатить 500 золотых] \"Хорошо, наливай свои пять кружек. Заодно поболтаем\".",
+      "enGB": "[Pay 500 gold] \"Fine, pour your five mugs. Let's have a chat.\""
+    },
+    {
+      "Key": "SingingBlade.Innkeeper.AnswerDecline",
+      "SimpleName": "SingingBlade.Innkeeper.AnswerDecline",
+      "ProcessTemplates": false,
+      "ruRU": "\"Пятьсот золотых за пять кружек твоего пойла? Нет уж, я не настолько хочу пить\".",
+      "enGB": "\"Five hundred gold for five mugs of your swill? No thanks, I'm not that thirsty.\""
+    },
+    {
+      "Key": "SingingBlade.Innkeeper.CueDecline",
+      "SimpleName": "SingingBlade.Innkeeper.CueDecline",
+      "ProcessTemplates": false,
+      "ruRU": "\"Как знаешь. Золото у тебя в кошеле, выпивка — в бочке, а болтовня — у меня за зубами. Пересохнет в горле — знаешь, где моя стойка\".",
+      "enGB": "\"Suit yourself. Your gold stays in your purse, the booze stays in the cask, and the chatter stays behind my teeth. Whenever your throat gets dry, you know where the bar is.\""
+    },
+    {
+      "Key": "SingingBlade.Innkeeper.CueRumor",
+      "SimpleName": "SingingBlade.Innkeeper.CueRumor",
+      "ProcessTemplates": false,
+      "ruRU": "{n}Бургаз проворно смахивает монеты под стойку, выставляет перед тобой пять мутных кружек и, перегнувшись вперёд, понижает голос до многозначительного хрипа.{/n} \"На здоровье. А к слову… поговаривают, будто на каких-то островах — то ли тут неподалёку, то ли дальше по течению — демоны время от времени слышат странный звук. Сначала — звонкий, чистый перезвон металла, аж зубы сводит. А следом — протяжный, мелодичный перебор струн, будто кто-то берёт аккорд прямо посреди резни\".",
+      "enGB": "{n}Burgaz briskly sweeps the coins beneath the counter, slides five cloudy mugs in front of you, and leans in with a conspiratorial rasp.{/n} \"Drink up. By the way… word goes round that out on some islands — maybe nearby, maybe further down the current — demons now and then hear a strange sound. First comes a bright, ringing clash of metal, sharp enough to set your teeth on edge. Right behind it follows a lingering, melodic harmonic — like taut strings chiming straight through a slaughter.\""
+    },
+    {
+      "Key": "SingingBlade.Innkeeper.CueRumorPart2",
+      "SimpleName": "SingingBlade.Innkeeper.CueRumorPart2",
+      "ProcessTemplates": false,
+      "ruRU": "\"И знаешь, что самое примечательное? Сразу после этой музыки над островом наступает мёртвая тишина — потому что в живых там больше никого не остаётся. Говорят, замешана какая-то редкая штуковина… но где именно те острова, что это за вещь и кто её таскает — Бездне ведомо\". {n}Он выпрямляется и с самым довольным видом похлопывает по стойке.{/n} \"Вот такие дела\".",
+      "enGB": "\"And you know the curious part? Right after that music, the whole island goes dead quiet — because there's nobody left alive on it. Folks say some rare piece of gear's behind it… though which islands those are, what the thing actually is, or who's carrying it, only the Abyss knows.\" {n}He straightens up and pats the counter with complete satisfaction.{/n} \"So there you have it.\""
+    },
+    {
+      "Key": "SingingBlade.Innkeeper.AnswerReplyThanks",
+      "SimpleName": "SingingBlade.Innkeeper.AnswerReplyThanks",
+      "ProcessTemplates": false,
+      "ruRU": "\"Спасибо за сведения\".",
+      "enGB": "\"Thanks for the information.\""
+    },
+    {
+      "Key": "SingingBlade.Innkeeper.AnswerReplyThatsIt",
+      "SimpleName": "SingingBlade.Innkeeper.AnswerReplyThatsIt",
+      "ProcessTemplates": false,
+      "ruRU": "\"И… это всё?\"",
+      "enGB": "\"And… that's it?\""
+    },
+    {
+      "Key": "SingingBlade.Innkeeper.AnswerReplyShitty",
+      "SimpleName": "SingingBlade.Innkeeper.AnswerReplyShitty",
+      "ProcessTemplates": false,
+      "ruRU": "\"Сведения у тебя такие же дерьмовые, как и твоя выпивка\".",
+      "enGB": "\"Your information is just as shitty as your booze.\""
+    },
+    {
+      "Key": "SingingBlade.Innkeeper.AnswerReplyRefund",
+      "SimpleName": "SingingBlade.Innkeeper.AnswerReplyRefund",
+      "ProcessTemplates": false,
+      "ruRU": "\"Верни деньги! Ты же ни черта толком не рассказал!\"",
+      "enGB": "\"Give me my money back! You didn't tell me a damn thing!\""
+    },
+    {
+      "Key": "SingingBlade.Innkeeper.CueReplyThanks",
+      "SimpleName": "SingingBlade.Innkeeper.CueReplyThanks",
+      "ProcessTemplates": false,
+      "ruRU": "\"Во-от! Сразу видно разумного гостя — ценит честный труд и не скулит из-за пары монет\". {n}Бургаз расплывается в кривой, но искренне довольной ухмылке.{/n} \"Заглядывай ещё, если золото снова станет оттягивать кошель — у меня таких историй полные бочки\".",
+      "enGB": "\"See? Now that's a sensible patron — appreciates honest work and doesn't whine over a handful of coin.\" {n}Burgaz stretches his face into a crooked yet genuinely pleased grin.{/n} \"Drop by again whenever gold starts weighing down your purse — I've got whole casks full of stories like that.\""
+    },
+    {
+      "Key": "SingingBlade.Innkeeper.CueReplyThatsIt",
+      "SimpleName": "SingingBlade.Innkeeper.CueReplyThatsIt",
+      "ProcessTemplates": false,
+      "ruRU": "\"А ты чего ждал в придачу к пяти кружкам выпивки? Точную карту с крестиком, опись чар и демона-провожатого?\" {n}Он разводит руками с видом глубоко оскорблённой невинности.{/n} \"Конкретика в Алушиньярре стоит вдесятеро дороже, а за пятьсот монет ты получил и выпивку, и чистую пищу для размышлений. Не благодари\".",
+      "enGB": "\"What did you expect thrown in with five mugs of booze? A marked treasure chart, a list of enchantments, and a demon guide?\" {n}He spreads his hands with an air of deeply wounded innocence.{/n} \"Specifics cost ten times as much in Alushinyrra. For five hundred coins you got your drinks and pure, uncut food for thought. Don't mention it.\""
+    },
+    {
+      "Key": "SingingBlade.Innkeeper.CueReplyShitty",
+      "SimpleName": "SingingBlade.Innkeeper.CueReplyShitty",
+      "ProcessTemplates": false,
+      "ruRU": "{n}Бургаз ничуть не обижается — напротив, разражается хриплым, скрипучим смешком и одобрительно кивает.{/n} \"Стабильность — знак качества! В трактире \"Не повезло\" всё держит один высокий стандарт: пойло обжигает глотку, слухи обжигают кошелёк, и ни один умник потом не скажет, что его не предупреждали вывеской над дверью\".",
+      "enGB": "{n}Far from taking offense, Burgaz breaks into a raspy, creaking chuckle and nods approvingly.{/n} \"Consistency is the mark of quality! Here at the Bad Luck Tavern everything keeps to one high standard: the booze burns your throat, the rumors burn your purse, and no wiseacre gets to claim the sign over the door didn't warn them.\""
+    },
+    {
+      "Key": "SingingBlade.Innkeeper.CueReplyRefund",
+      "SimpleName": "SingingBlade.Innkeeper.CueReplyRefund",
+      "ProcessTemplates": false,
+      "ruRU": "{n}Ухмылка мгновенно сползает с морщинистой физиономии Бургаза, а его рука как бы невзначай опускается под стойку — туда, где наверняка припрятано что-то тяжёлое.{/n} \"Потише, герой. По счёту ты купил пять кружек выпивки — вон они стоят, пей на здоровье. А болтовня шла бесплатно, просто по доброте душевной. За бесплатные разговоры в Нижнем городе денег не возвращают\".",
+      "enGB": "{n}The grin drops off Burgaz's wrinkled face in an instant, and one hand casually dips beneath the counter — where something heavy is almost certainly waiting.{/n} \"Easy there, hero. On paper you bought five mugs of booze — there they sit, drink to your health. The chatter came free, out of the goodness of my heart. Nobody hands out refunds for free conversation in the Lower City.\""
+    },
+    {
+      "Key": "SingingBlade.Storm.SuppressedLog",
+      "SimpleName": "SingingBlade.Storm.SuppressedLog",
+      "ProcessTemplates": false,
+      "ruRU": "Поющий клинок: «Гроза Элизиума» безмолвствует на критическом ударе, пока активно «Дотянуться до звёзд».",
+      "enGB": "Singing Blade: Storm of Elysium keeps silent on a critical hit while Reach for the Stars is active."
+    },
+    {
+      "Key": "SingingBlade.Storyteller.AnswerShowBlade",
+      "SimpleName": "SingingBlade.Storyteller.AnswerShowBlade",
+      "ProcessTemplates": false,
+      "ruRU": "[Показать Поющий клинок] \"Посмотри на этот скимитар. Расскажи, что помнит его сталь\".",
+      "enGB": "[Show the Singing Blade] \"Look at this scimitar. Tell me what its steel remembers.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.CueAct1_1",
+      "SimpleName": "SingingBlade.Storyteller.CueAct1_1",
+      "ProcessTemplates": false,
+      "ruRU": "{n}Сказитель берёт скимитар в руки, и в тот же миг старческая сутулость исчезает. Пальцы сжимают рукоять жёстко, по-хозяйски, подбородок вздёргивается вверх, словно слепой эльф смотрит сквозь потолок в далёкое небо. Голос его становится хрипловатым, резким и голодным.{/n} \"В Алушиньярре нет звёзд. Есть гнилой свет, чужие острова да кривые берега на отцовских картах. В шестнадцать я украла у него лоцию, стащила чужую саблю и поклялась: я выберусь из этой ямы так высоко, чтобы звёзды можно было потрогать ладонью. Хоть по верёвкам, хоть по чужим головам\".",
+      "enGB": "{n}The Storyteller takes the scimitar, and in an instant his aged stoop vanishes. His fingers clamp onto the grip with hard, possessive certainty, chin tilted upward as if the blind elf were staring straight through the ceiling at a distant sky. His voice turns rough, sharp, and hungry.{/n} \"There are no stars in Alushinyrra. Only rotten glare, shifting islands, and crooked coastlines on my father's charts. At sixteen I stole one of his rutters, lifted somebody's saber, and swore I'd climb out of that pit high enough to put my palm right on the stars. Up rigging if I could — over other people's heads if I had to.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.CueAct1_2",
+      "SimpleName": "SingingBlade.Storyteller.CueAct1_2",
+      "ProcessTemplates": false,
+      "ruRU": "\"На честных парусах из Бездны не выплывешь — я поняла это рано. Поэтому я лезла туда, куда нормальные люди даже смотреть боятся: в затопленные гробницы, под печати мёртвых магов, на ночной торг к демонам в мокром шёлке. Там я и выторговала этот немой скимитар утонувшего императора — за весь трюм «Ястреба» и ещё одну цену шёпотом. Матросы крестились и ворчали, что сталь проклята. Тем лучше. Чистые игрушки годятся на полку, а до звёзд дотягиваются только проклятыми вещами\".",
+      "enGB": "\"You don't sail out of the Abyss on honest canvas — I learned that early. So I went where sensible folk won't even look: flooded tombs, broken seals of dead archmages, night-market stalls run by demons in soaking silk. That's where I bought this mute scimitar of a drowned emperor — for the Hawk's entire hold and one more price whispered into my ear. My crew muttered that the steel was cursed. Good. Clean toys belong on a mantelpiece; only cursed things reach high enough to grab the stars.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.Ans1Deal",
+      "SimpleName": "SingingBlade.Storyteller.Ans1Deal",
+      "ProcessTemplates": false,
+      "ruRU": "\"Тебя тянуло к проклятым гробницам и демоническим сделкам. Не боялась, что однажды заплатишь слишком дорого?\"",
+      "enGB": "\"You sought out cursed tombs and demonic bargains. Weren't you afraid the price would swallow you whole?\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.Cue1Deal",
+      "SimpleName": "SingingBlade.Storyteller.Cue1Deal",
+      "ProcessTemplates": false,
+      "ruRU": "{n}По губам Сказителя пробегает холодная, хищная усмешка.{/n} \"Боятся те, кому есть что беречь внизу. Я вскрывала склепы, где воздух сжигал лёгкие, и сбрасывала за борт всякого, кто дрогнул у сундука. Проклятая вещь — это чужая сила, за которую уже заплатил прежний хозяин; надо лишь вырвать её и не моргнуть первой. Тот демон в шёлке потребовал сверху «первую тишину, о которой я пожалею» — или песню, которую захочу дослушать до конца. Я расхохоталась ему в зубы: за сталь, которая рубит чужое небо, я бы отдала и полкоманды, а уж какую-то песню — даром\".",
+      "enGB": "{n}A cold, predatory grin crosses the Storyteller's lips.{/n} \"Only people with something worth keeping down in the dirt are afraid. I cracked open crypts where the air blistered your lungs, and tossed overboard anyone who flinched at the chest. A cursed relic is someone else's power, already paid for by the last fool; all you have to do is wrench it loose and not blink first. That demon in wet silk asked on top for ‘the first song you want to hear to the end.’ I laughed right in his teeth: for steel that could cut through a sky, I'd have traded half a crew, let alone some song.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.Ans1Meet",
+      "SimpleName": "SingingBlade.Storyteller.Ans1Meet",
+      "ProcessTemplates": false,
+      "ruRU": "\"А потом на палубу свалилась рыжая азата. Чем она тебя зацепила?\"",
+      "enGB": "\"And then the red-haired azata fell onto your deck. What caught your eye about her?\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.Cue1Meet1",
+      "SimpleName": "SingingBlade.Storyteller.Cue1Meet1",
+      "ProcessTemplates": false,
+      "ruRU": "\"Представь: я годами шарю по гробницам зла и грызу глотки за клочки карт, чтобы добраться до звёзд — и вдруг прямо посреди абордажа мне под сапоги сваливается живой кусок того самого неба. Рыжая, в чужой крови, шерсть дыбом, глаза горят святой брезгливостью. «Ничья», — бросает мне снизу вверх. Первая моя мысль была чистой, как у акулы: вот она, самая редкая добыча во всём Ишиаре. Живая лестница к звёздам, и даже замка взламывать не пришлось\".",
+      "enGB": "\"Picture it: for years I've been looting evil tombs and ripping throats for scraps of star-charts — and suddenly, right in the middle of a boarding fight, a living piece of that very sky drops at my boots. Red fur bristled up, sitting in somebody else's blood, eyes blazing with saintly disgust. ‘Nobody's,’ she snaps up at me. My first thought was pure shark: there's the rarest prize on the whole Ishiar. A living ladder to the stars, and I didn't even have to break a lock.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.Cue1Meet2",
+      "SimpleName": "SingingBlade.Storyteller.Cue1Meet2",
+      "ProcessTemplates": false,
+      "ruRU": "\"Только добыча оказалась с зубами. В бою она пела с юта, складывая пространство под мой скимитар — и я впервые била так далеко, будто и правда резала небо. А ночью эта чистюля, которая днём морщилась от моей крови, не сбегала и не ломалась, а сидела на моём корабле и смотрела на меня так, будто хотела вытравить из меня Бездну одним взглядом. Меня это бесило. И тянуло сильнее любого клада\".",
+      "enGB": "\"Only the prize had teeth. In battle she sang from the quarterdeck, folding space beneath my scimitar until my strikes reached so far it felt like cutting open the sky itself. And at night this spotless creature — who curled her lip at my blood by day — didn't flee and didn't break; she stayed on my ship and looked at me as if she meant to scour the Abyss out of me by sheer stare. It infuriated me. And it hooked me deeper than any hoard.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.Ans1Next",
+      "SimpleName": "SingingBlade.Storyteller.Ans1Next",
+      "ProcessTemplates": false,
+      "ruRU": "\"Продолжай. Как вы уживались рядом?\"",
+      "enGB": "\"Go on. How did the two of you last side by side?\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.CueAct2_1",
+      "SimpleName": "SingingBlade.Storyteller.CueAct2_1",
+      "ProcessTemplates": false,
+      "ruRU": "\"Она думала, будто я стану мягче рядом с её песнями. Чёрта с два. Я как шла по головам, так и шла: грабила караваны, вскрывала проклятые склепы на мёртвых рифах, сдавала пленных каперов своему договорному демону в счёт старых долгов и даже не оборачивалась на крик. Мне нужна была высота, а не чистая совесть. Рыжая после таких вечеров молчала и смотрела в воду, будто я её лично вываляла в саже — но на следующее утро всё равно шла на абордаж и пела для моего клинка\".",
+      "enGB": "\"She thought her songs would soften me. Like hell they would. I kept walking over heads same as ever: raiding convoys, cracking cursed vaults on dead reefs, handing captured privateers to my contracted demon to settle old debts without turning back at the screaming. I wanted height, not a clean conscience. After nights like that, red would go silent and stare into the black water as if I'd dragged her through soot myself — yet next morning she still stepped onto the deck and sang for my blade.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.CueAct2_2",
+      "SimpleName": "SingingBlade.Storyteller.CueAct2_2",
+      "ProcessTemplates": false,
+      "ruRU": "{n}Пальцы Сказителя сжимают рукоять так туго, что костяшки белеют; в голосе звенит холодная, жёсткая злость.{/n} \"А на каждую седьмую ночь она исчезала в своём Элизиуме. Возвращалась на рассвете — чистая, пропахшая чужой грозой — и прятала глаза. Стыдилась меня перед своими крылатыми святошами. Как будто я была грязной привычкой, которую держат в трюме. И при этом каждое утро, стоило мне ткнуться ей в мех или задрать ей подбородок, она забывала про всё своё небо. Вот тогда я и поняла: пока Дверь туда закрыта для меня, эта девчонка так и будет смотреть на меня сверху вниз\".",
+      "enGB": "{n}The Storyteller's knuckles whiten around the hilt; a hard, cold anger rings beneath his voice.{/n} \"Then every seventh night she vanished back to her Elysium. Came back at dawn — clean, smelling of foreign storm — and hid her eyes. Ashamed of me in front of her winged saints, as if I were some filthy habit kept below decks. Yet every morning, the instant I buried my face in her fur or tipped her chin up, she forgot her whole precious sky. That's when I saw it plain: so long as that Door stayed shut to me, she'd keep looking down her nose at me.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.Ans2Why",
+      "SimpleName": "SingingBlade.Storyteller.Ans2Why",
+      "ProcessTemplates": false,
+      "ruRU": "\"Если она тебя так злила, почему ты не прогнала её — или не попросила остаться внизу с тобой?\"",
+      "enGB": "\"If she angered you so much, why didn't you throw her off your ship — or ask her to stay down here with you?\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.Cue2Why1",
+      "SimpleName": "SingingBlade.Storyteller.Cue2Why1",
+      "ProcessTemplates": false,
+      "ruRU": "{n}Сказитель коротко и жёстко усмехается.{/n} \"Прогнать? Я никогда не выпускаю из рук то, что уже назвала своим — даже если оно обжигает. А просить… Попроси я её остаться, она бы осталась из жалости, как ангел, спустившийся в канаву к пропащей душе. И всю жизнь любовалась бы собственным подвигом. Я скорее сдохну, чем позволю кому-то меня «спасать» или терпеть из милости\".",
+      "enGB": "{n}The Storyteller lets out a short, harsh laugh.{/n} \"Throw her off? I never let go of what I've already claimed — even when it burns. And beg? If I'd asked her to stay, she would have stayed out of pity, like an angel stooping into a gutter for a lost soul, admiring her own noble sacrifice for the rest of our lives. I'd rather rot than let anyone ‘save’ me or endure me out of charity.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.Cue2Why2",
+      "SimpleName": "SingingBlade.Storyteller.Cue2Why2",
+      "ProcessTemplates": false,
+      "ruRU": "\"К тому же… чёрт бы её побрал. Всю жизнь я спала вполглаза, с ножом под подушкой, потому что на «Ястребе» любая слабость стоит глотки. А у неё на коленях, под этой её кривой серебряной звездой на плече, я отрубалась намертво. Она была единственной тварью на всём свете, рядом с которой мне не нужно было скалить зубы. Значит, я должна была затащить себя на её высоту — не ползком, а на равных\".",
+      "enGB": "\"Besides… damn her hide. My whole life I slept half-awake with a knife under my pillow, because on the Hawk a moment's weakness costs your throat. Yet with my head on her knees, under that crooked silver star she stitched onto my shoulder, I went out like a dead weight. She was the one creature alive I didn't have to bare my teeth around. Which meant I was going to drag myself up to her altitude — not crawling, as an equal.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.Ans2Door",
+      "SimpleName": "SingingBlade.Storyteller.Ans2Door",
+      "ProcessTemplates": false,
+      "ruRU": "\"И ты пошла к Двери Элизиума сама, как на очередной абордаж?\"",
+      "enGB": "\"So you went after the Door of Elysium yourself, like one more boarding raid?\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.Cue2Door1",
+      "SimpleName": "SingingBlade.Storyteller.Cue2Door1",
+      "ProcessTemplates": false,
+      "ruRU": "\"А как ещё берут запертые двери? Она сказала мне однажды, задрав нос: туда, мол, не входят с бездновской гарью и чужой кровью на руках. Я выследила, где её ветер смыкает воздух, подошла вплотную и вцепилась в этот свет голыми руками. Меня не пускали? Ни одна гробница ещё не закрывалась у меня перед носом. Свет пошёл по ладоням, как раскалённая цепь, а я держала и смеялась сквозь зубы — думала, выжжет скверну, если хватит упрямства не разжать пальцев\".",
+      "enGB": "\"How else do you take a locked door? She told me once, nose in the air, that nobody crosses in carrying Abyssal soot and other people's blood. I tracked down where her wind folds the air shut, walked right up, and grabbed that light bare-handed. Refusing me entry? No vault had ever slammed shut in my face before. The light ate into my palms like white-hot chain, and I held on, grinning through my teeth — figured if I was stubborn enough not to let go, the taint would burn off.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.Cue2Door2",
+      "SimpleName": "SingingBlade.Storyteller.Cue2Door2",
+      "ProcessTemplates": false,
+      "ruRU": "\"Не выжгло. Только мясо слезло до кости, а Дверь так и не поддалась. Я оборвала белый подбой плаща на бинты и соврала ей про сорвавшийся крюк — ещё не хватало, чтобы она учуяла горелую плоть и завела свою шарманку про вину. Она поверила с таким жадным облегчением, что мне захотелось разбить ей о голову флягу. Но я только сказала: «Иди под своё небо». И начала искать другой ключ\".",
+      "enGB": "\"It didn't. Just stripped the flesh to the bone while the Door never budged an inch. I tore the white lining off my cloak hem for bandages and lied about a slipped grappling hook — last thing I needed was her smelling scorched meat and starting her guilt sermon. She believed me with such eager relief I half wanted to crack a flask over her head. Instead I just told her: ‘Go back to your sky.’ And started hunting for a nastier key.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.Ans2Next",
+      "SimpleName": "SingingBlade.Storyteller.Ans2Next",
+      "ProcessTemplates": false,
+      "ruRU": "\"Что ты сделала, когда она не вернулась через семь дней?\"",
+      "enGB": "\"What did you do when she didn't come back after seven days?\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.CueAct3_1",
+      "SimpleName": "SingingBlade.Storyteller.CueAct3_1",
+      "ProcessTemplates": false,
+      "ruRU": "\"Семь дней. Четырнадцать. Тридцать. Я стояла на корме и злилась — не от горя, от того, что снова упёрлась в потолок. Если чистое небо не берёт рождённую в Бездне, значит, я взломаю себя сама — самой грязной, самой проклятой штукой, какую только можно вытащить со дна Ишиара. Я напоила своего договорного демона и вытрясла из него тайну острова хлама: оброненная столетия назад искра Ноктикулы, которая переплавляет саму суть того, кто её удержит. Он сказал: цена — всё. Ну и чёрт с ним. Мне всё равно не нужна жизнь, в которой я останусь внизу\".",
+      "enGB": "\"Seven days. Fourteen. Thirty. I stood at the stern fuming — not grieving, furious at hitting a ceiling again. If a clean sky won't take someone born in the Abyss, then I'll break myself open with the filthiest, most cursed thing ever dredged off the floor of the Ishiar. I got my contracted demon drunk and shook out the secret of the rubbish-isle: a spark Nocticula discarded centuries ago, one that reforges the very essence of whoever can hold it. He said the price was everything. Good. I had no use for a life spent stuck down in the pit anyway.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.CueAct3_2",
+      "SimpleName": "SingingBlade.Storyteller.CueAct3_2",
+      "ProcessTemplates": false,
+      "ruRU": "{n}Сказитель медленно склоняет голову; руки его разжимаются с гарды и поворачиваются ладонями вверх, словно сжимают невидимый уголь. Голос садится до хрипа, но в нём по-прежнему слышна дерзкая, несломленная улыбка.{/n} \"Последняя гробница зла, в которую я полезла — только на этот раз без лома и без отхода. Плащ я всё-таки сняла и сложила рядом, звездой вверх: жалко стало жечь её кривое шитьё. Когда я сомкнула ладони на искре, огонь пошёл прямо в кость с шипением, как железо в воде. Ниже на ржавом якоре сидела сама Ноктикула и смотрела на меня, как на дуру в зверинце. Пусть смотрит. Зато я наконец жгла Бездну из себя — по своим правилам\".",
+      "enGB": "{n}The Storyteller slowly bows his head; his hands leave the crossguard and turn palms upward as though clenching an invisible ember. His voice drops to a ragged rasp, yet a defiant, unbroken grin still cuts through it.{/n} \"The last evil tomb I ever broke into — only this time with no crowbar and no exit route. Still took my cloak off first and folded it neatly beside me, star-side up: couldn't bring myself to scorch her crooked stitching. When I closed my hands around the spark, fire hissed straight into the bone like iron plunged in water. Down-slope on a rusted anchor sat Nocticula herself, watching me like a fool in a menagerie. Let her watch. At least I was burning the Abyss out of myself on my own terms.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.CueAct3_3",
+      "SimpleName": "SingingBlade.Storyteller.CueAct3_3",
+      "ProcessTemplates": false,
+      "ruRU": "\"А потом воздух за спиной лопнул, и на чёрные камни вывалилась рыжая. Кричала, что ждала одного моего слова, хватала мои обгорелые обрубки — впервые сама, без брезгливости, вся в моей саже и крови. И запела. Боги, как же паршиво она пела — срывалась, захлёбывалась, путала ноты, ни капли от её хвалёного небесного хора. Зато пела не звёздам и не святошам наверху — пела мне одной. И тут до меня дошло сквозь дым: вот оно. Я всё-таки дотянулась\".",
+      "enGB": "\"Then the air cracked behind me, and out onto the black rocks tumbled red. Screaming she'd waited for one word from me, grabbing my charred stumps — for the first time on her own, no disgust left, smeared in my soot and blood. And she started singing. Gods, she sang horribly — voice cracking, choking, dropping notes, nothing like her prized heavenly choir. Only she wasn't singing to the stars or her saints up above — she was singing to me alone. And through the smoke it hit me: there it was. I'd reached them after all.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.CueAct3_4",
+      "SimpleName": "SingingBlade.Storyteller.CueAct3_4",
+      "ProcessTemplates": false,
+      "ruRU": "\"Под самый конец, когда свет уже рвал меня прочь от тела, я почувствовала, как она вцепилась в ту тихую часть меня, что засыпала у неё на коленях, — и с силой вплела её в мой немой скимитар вместе со своим голосом. Украла. Нарушила главный закон своего Элизиума, как заправская воровка с Алушиньярры. Я могла выдернуть руку. Могла не дать ей запереть меня. Не стала. Три года она строила из себя чистенькую — а в последний миг наконец решилась испачкать руки ради того, чего хочет. Ну так держи, шельма. Пусть хоть сталь поёт, раз мне не досталось неба\".",
+      "enGB": "\"Right at the end, when the light was already tearing me loose from my body, I felt her latch onto that quiet piece of me that used to sleep on her knees — and force it into my mute scimitar alongside her own voice. Stole it. Broke the highest law of her precious Elysium like a born thief from Alushinyrra. I could have yanked free. Could have stopped her shutting the lock. I didn't. Three years she acted too pure to touch dirt — and at the very last second she finally dirtied her hands for what she wanted. Fine then, little rogue. Keep it. Let the steel sing, since the sky wouldn't have me.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.CueAct3Exit",
+      "SimpleName": "SingingBlade.Storyteller.CueAct3Exit",
+      "ProcessTemplates": false,
+      "ruRU": "{n}Долгую секунду Сказитель сидит не шевелясь, затем медленно выдыхает. Жёсткая осанка пиратского капитана тает, и перед вами снова усталый древний эльф.{/n} \"Страшное и удивительное оружие. Ирвен не была доброй душой — она шла к звёздам по костям, не щадя ни чужих, ни себя, и проклятия манили её сильнее молитв. Но в этом клинке сошлись две упрямые воли: та, что всю жизнь рвалась вверх любой ценой, и та, что ради неё решилась на единственный в жизни грех… так и не узнав, что пленница сама отдала ей ключ\".",
+      "enGB": "{n}For a long beat the Storyteller sits motionless, then slowly exhales. The hard posture of the pirate captain melts away, leaving the weary ancient elf before you once more.{/n} \"A fierce and remarkable weapon. Irven was no gentle soul — she climbed toward the stars over bone, sparing neither others nor herself, drawn to curses far more than prayers. Yet within this blade two stubborn wills collided: one that clawed upward at any price, and one that dared her sole sin for her sake… never knowing the captive handed her the key willingly.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.AnsFinalFuture",
+      "SimpleName": "SingingBlade.Storyteller.AnsFinalFuture",
+      "ProcessTemplates": false,
+      "ruRU": "\"Что ты видишь в будущем этого клинка, Сказитель?\"",
+      "enGB": "\"What do you see in this blade's future, Storyteller?\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.CueFinalFuture1",
+      "SimpleName": "SingingBlade.Storyteller.CueFinalFuture1",
+      "ProcessTemplates": false,
+      "ruRU": "{n}Сказитель проводит кончиками пальцев вдоль изогнутого обуха, прислушиваясь к тонкому, почти хищному звону воздуха.{/n} \"Грядущее натянуто, как парус перед шквалом. Я вижу клинок, который всё ещё рвётся вверх — сквозь демоническую кровь, проклятия и закрытые двери, не спрашивая ни у кого позволения. Но в этом звоне больше нет безысходности: где-то далеко, на чёрном камне Ишиара, безголосая тень поднимает голову и слышит, что её сталь снова режет небо\".",
+      "enGB": "{n}The Storyteller draws his fingertips along the curved spine, listening to the thin, almost fierce hum in the air.{/n} \"The future pulls taut like canvas before a squall. I see a blade that still claws upward — through demonic blood, curses, and locked doors, asking no one's leave. Yet there is no despair left in its ringing: far away, on a black rock in the Ishiar, a voiceless shadow lifts her head and hears her steel cutting open the sky once more.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.CueFinalFuture2",
+      "SimpleName": "SingingBlade.Storyteller.CueFinalFuture2",
+      "ProcessTemplates": false,
+      "ruRU": "\"Ирвен верила, что до звёзд можно добраться только силой и проклятием, {name}. Похоже, теперь у клинка появился шанс узнать, можно ли дойти туда и не сжечь всё вокруг дотла\".",
+      "enGB": "\"Irven believed the stars could only be reached by force and curses, {name}. It seems the blade now has a chance to discover whether one can climb that high without burning everything to ash along the way.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.AnsFinalAzata",
+      "SimpleName": "SingingBlade.Storyteller.AnsFinalAzata",
+      "ProcessTemplates": false,
+      "ruRU": "\"Если звёзды не хотели пускать её — мы принесём её песню прямо к ним, никого не спрашивая\".",
+      "enGB": "\"If the stars wouldn't let her in, we'll carry her song straight to them without asking permission.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.CueFinalAzata",
+      "SimpleName": "SingingBlade.Storyteller.CueFinalAzata",
+      "ProcessTemplates": false,
+      "ruRU": "{n}По лицу слепого эльфа скользит тихая, понимающая улыбка.{/n} \"Вот на такие слова капитан Ирвен точно рассмеялась бы и подняла кружку. Быть может, в ваших руках та проклятая лестница из Бездны наконец дотянется до неба — и ни одна дверь больше не посмеет захлопнуться перед ней\".",
+      "enGB": "{n}A quiet, knowing smile crosses the blind elf's face.{/n} \"Now those are words Captain Irven would surely have laughed at and raised a mug to. Perhaps in your hands that cursed ladder out of the Abyss will reach the sky at last — and no door will dare slam shut in its face again.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.AnsFinalThanks",
+      "SimpleName": "SingingBlade.Storyteller.AnsFinalThanks",
+      "ProcessTemplates": false,
+      "ruRU": "\"Благодарю тебя за эту историю, Сказитель\".",
+      "enGB": "\"Thank you for this story, Storyteller.\""
+    },
+    {
+      "Key": "SingingBlade.Storyteller.CueFinalThanks",
+      "SimpleName": "SingingBlade.Storyteller.CueFinalThanks",
+      "ProcessTemplates": false,
+      "ruRU": "{n}Сказитель отвечает лёгким поклоном и бережно возвращает вам «Поющий клинок».{/n} \"Благодарю и вас, {name}. Редко попадается сталь, в которой жестокая воля и отчаянная любовь звучат одной нотой\".",
+      "enGB": "{n}The Storyteller answers with a slight bow and gently returns the Singing Blade to you.{/n} \"And thank you, {name}. Seldom does one hold steel in which ruthless will and desperate love strike a single note.\""
     }
   ]
 }

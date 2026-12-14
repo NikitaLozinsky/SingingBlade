@@ -1,6 +1,7 @@
 # Build and output directories
 bin/
 obj/
+dist/
 
 # IDE and Editor files
 .idea/

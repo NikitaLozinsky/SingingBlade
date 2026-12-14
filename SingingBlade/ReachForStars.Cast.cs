@@ -235,6 +235,10 @@ namespace SingingBlade
             var blueprint = spell?.Blueprint;
             if (blueprint == null) return false;
 
+            // Пользовательская настройка UMM: разрешить любой луч (spell.IsRay проверено
+            // выше, IsOwnAbility отсечено ещё раньше, а IsEnemy(target) проверится ниже).
+            if (Main.Settings?.AllowAnyRaySpell == true) return true;
+
             if (IsMagusBookSpell(spell)) return true;
 
             if (_extraDeliverable == null)

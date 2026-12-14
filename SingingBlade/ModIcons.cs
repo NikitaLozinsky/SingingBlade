@@ -17,9 +17,15 @@ namespace SingingBlade
     // на одолженную ванильную иконку. Отсутствие картинки не должно ронять мод.
     internal static class ModIcons
     {
-        // Только баффы и способности. У САМОГО меча иконку не подменяем: он намеренно
-        // переиспользует иконку и модель ванильного "Несущего веру" (см. BuildItem).
+        // Иконки самого скимитара «Поющий клинок» в инвентаре (квадратный PNG с
+        // прозрачным фоном RGBA32, Карточка 04): классическая и струнная (под Вариант B).
+        // При отсутствии файла — откат на Faith Bearer.
+        public const string Item = "SingingBladeItem.png";
+        public const string ItemHarp = "SingingBladeItemHarp.png";
+
+        // Иконки способностей и баффов мода.
         public const string Song = "BladeSong.png";
+        public const string SongEmpowered = "BladeSongEmpowered.png";
 
         // Способность «Дотянуться до звёзд» и её бафф. Крылатый клинок в молниях — по
         // образу из истории клинка: заклинание, пойманное на лету и вогнанное остриём.
@@ -34,7 +40,12 @@ namespace SingingBlade
         public static Sprite Load(string fileName)
         {
             if (string.IsNullOrEmpty(fileName)) return null;
-            if (Cache.TryGetValue(fileName, out var cached)) return cached;
+            // Проверяем Unity fake-null (cached != null): без HideAndDontSave
+            // Resources.UnloadUnusedAssets мог выгрузить рантайм-спрайт под кэшем.
+            if (Cache.TryGetValue(fileName, out var cached) && cached != null && cached.texture != null)
+            {
+                return cached;
+            }
 
             Sprite sprite = null;
             try
@@ -50,11 +61,17 @@ namespace SingingBlade
                     if (texture.LoadImage(bytes))
                     {
                         texture.name = "SingingBlade_" + fileName;
+                        texture.hideFlags = HideFlags.HideAndDontSave;
                         sprite = Sprite.Create(
                             texture,
                             new Rect(0f, 0f, texture.width, texture.height),
                             new Vector2(0.5f, 0.5f));
                         sprite.name = texture.name;
+                        sprite.hideFlags = HideFlags.HideAndDontSave;
+                    }
+                    else
+                    {
+                        Object.Destroy(texture);
                     }
                 }
             }

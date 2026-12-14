@@ -59,25 +59,10 @@ namespace SingingBlade
             // (EntityFact.PostLoadComponents: "can't find source component" -> Dispose).
             buff.name = "SingingBladeCutTheSkiesBuff";
 
-            // ВСЯ механика дистанционного удара — вот этот один компонент, и до
-            // 2026-09-22 его здесь не было вовсе: бафф вешался, очко резерва тратилось,
-            // а клинок оставался обычным (симптом у игрока: "способность тратится, но
-            // ничего не происходит"). В старой схеме (RangedStrike = false) досягаемость
-            // меняться НЕ должна — там подход к цели делает код, — поэтому компонент
-            // ставится только в режиме дистанционного удара.
-            //
-            // Почему бонус к стату, а не патч дальности: движок считает дальность оружия
-            // как AttackRange + ReachRange, где ReachRange = max(Reach - 5, 0)
-            // (CharacterStats.ReachRange, UnitDescriptor.GetWeaponRange). У среднего
-            // существа Reach = 5 (модификатор размера, WeaponSizeExtension), значит
-            // +20 к стату даёт ReachRange 20 футов и дальность удара 5 + 20 = 25.
-            // Дальше всё работает само: ItemEntityWeapon.AttackRange спрашивает
-            // GetWeaponRange у владельца, а UnitAttack.GetApproachRadius — у оружия,
-            // поэтому цель в 25 футах считается "достаточно близкой" и подход не нужен.
-            //
-            // AddStatBonus, а не AddContextStatBonus: ровно так это делает ваниль для
-            // этого же стата (BloodragerSerpentineElasticityBuff, +5 Reach,
-            // Descriptor = UntypedStackable), и он не зависит от наличия контекста.
+            // AddStatBonus остаётся строго под индексом 0 (совместимость с сохранениями).
+            // Под индексом 1 — наш собственный уникальный звёздный эффект прямо на 3D-лезвии
+            // «Поющего клинка» (StarlightBladeVfx.cs: 16 парящих 4-лучевых звёзд, 2 спирали
+            // созвездий, звёздная дуга вдоль кромки и прохладное сияние без ванильного жёлтого свечения).
             buff.ComponentsArray = new BlueprintComponent[]
             {
                 new AddStatBonus
@@ -86,7 +71,8 @@ namespace SingingBlade
                     Stat = StatType.Reach,
                     Value = ReachForStars.ReachBonusFeet,
                     ScaleByBasicAttackBonus = false
-                }
+                },
+                new ReachForStarsBladeVfxComponent()
             };
 
             Reflect.Set(buff, "m_DisplayName", SingingBladeLocalization.CreateString(L.ReachForStarsName));

@@ -61,14 +61,17 @@
            (ModIcons.cs), поэтому их достаточно просто положить рядом с DLL —
            встраивать в ресурсы сборки не нужно. -->
       <SingingBladeAssets Include="$(ProjectDir)Assets\*.png" />
+      <SingingBladeModelAssets Include="$(ProjectDir)Assets\Models\*.*" />
     </ItemGroup>
 
     <Target Name="DeployMod" AfterTargets="Build">
         <MakeDir Directories="$(ModDeployPath)" Condition="!Exists('$(ModDeployPath)')" />
+        <MakeDir Directories="$(ModDeployPath)\Assets\Models" Condition="!Exists('$(ModDeployPath)\Assets\Models')" />
         <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ModDeployPath)" />
         <Copy SourceFiles="$(ProjectDir)Info.json" DestinationFolder="$(ModDeployPath)" />
         <Copy SourceFiles="$(ProjectDir)Localization.json" DestinationFolder="$(ModDeployPath)" />
         <Copy SourceFiles="@(SingingBladeAssets)" DestinationFolder="$(ModDeployPath)\Assets" />
+        <Copy SourceFiles="@(SingingBladeModelAssets)" DestinationFolder="$(ModDeployPath)\Assets\Models" />
     </Target>
 
 </Project>

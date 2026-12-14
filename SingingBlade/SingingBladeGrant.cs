@@ -16,7 +16,9 @@ namespace SingingBlade
         {
             if (Game.Instance?.Player == null)
             {
-                return "Нет активной игровой сессии — загрузите сохранение.";
+                return SingingBladeLocalization.Ui(
+                    "Нет активной игровой сессии — загрузите сохранение.",
+                    "No active game session — load a save first.");
             }
 
             var itemRef = Reflect.Ref<BlueprintItemReference>(Guids.ItemGuid);
@@ -29,25 +31,33 @@ namespace SingingBlade
             var alreadyHas = Game.Instance.Player.Party.Any(unit => unit.Inventory.Contains(itemRef));
             if (alreadyHas)
             {
-                return "Поющий клинок уже есть у партии — повторно не выдаю.";
+                return SingingBladeLocalization.Ui(
+                    "Поющий клинок уже есть у партии — повторно не выдаю.",
+                    "The party already has the Singing Blade — not granting a duplicate.");
             }
 
             var blueprint = ResourcesLibrary.TryGetBlueprint<BlueprintItemWeapon>(Guids.ItemGuid);
             if (blueprint == null)
             {
-                return "Блюпринт предмета не найден (мод не успел зарегистрировать блюпринты).";
+                return SingingBladeLocalization.Ui(
+                    "Блюпринт предмета не найден (мод не успел зарегистрировать блюпринты).",
+                    "Item blueprint not found (mod blueprints are not registered yet).");
             }
 
             var mainCharacter = GameHelper.GetPlayerCharacter();
             if (mainCharacter == null)
             {
-                return "Не найден главный персонаж партии.";
+                return SingingBladeLocalization.Ui(
+                    "Не найден главный персонаж партии.",
+                    "Main player character not found.");
             }
 
             var entity = mainCharacter.Inventory.Add(blueprint);
             entity.Identify();
 
-            return "Поющий клинок выдан в инвентарь главного персонажа партии.";
+            return SingingBladeLocalization.Ui(
+                "Поющий клинок выдан в инвентарь главного персонажа партии.",
+                "Singing Blade has been added to the main character's inventory.");
         }
 
         // Удаляет все имеющиеся экземпляры клинка и выдаёт свежий.
@@ -62,13 +72,17 @@ namespace SingingBlade
         {
             if (Game.Instance?.Player == null)
             {
-                return "Нет активной игровой сессии — загрузите сохранение.";
+                return SingingBladeLocalization.Ui(
+                    "Нет активной игровой сессии — загрузите сохранение.",
+                    "No active game session — load a save first.");
             }
 
             var blueprint = ResourcesLibrary.TryGetBlueprint<BlueprintItemWeapon>(Guids.ItemGuid);
             if (blueprint == null)
             {
-                return "Блюпринт предмета не найден (мод не успел зарегистрировать блюпринты).";
+                return SingingBladeLocalization.Ui(
+                    "Блюпринт предмета не найден (мод не успел зарегистрировать блюпринты).",
+                    "Item blueprint not found (mod blueprints are not registered yet).");
             }
 
             var removed = 0;
@@ -85,13 +99,17 @@ namespace SingingBlade
             var mainCharacter = GameHelper.GetPlayerCharacter();
             if (mainCharacter == null)
             {
-                return "Не найден главный персонаж партии.";
+                return SingingBladeLocalization.Ui(
+                    "Не найден главный персонаж партии.",
+                    "Main player character not found.");
             }
 
             var entity = mainCharacter.Inventory.Add(blueprint);
             entity.Identify();
 
-            return $"Убрано старых экземпляров: {removed}. Выдан новый Поющий клинок — не забудьте взять его в руки.";
+            return SingingBladeLocalization.Ui(
+                $"Убрано старых экземпляров: {removed}. Выдан новый Поющий клинок — не забудьте взять его в руки.",
+                $"Removed old copies: {removed}. Granted a fresh Singing Blade — don't forget to equip it.");
         }
     }
 }

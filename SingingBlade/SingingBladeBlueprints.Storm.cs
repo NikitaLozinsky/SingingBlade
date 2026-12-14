@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
@@ -16,6 +17,7 @@ using Kingmaker.Enums.Damage;
 using Kingmaker.EntitySystem.Stats;
 using Kingmaker.Items;
 using Kingmaker.Localization;
+using Kingmaker.PubSubSystem;
 using Kingmaker.ResourceLinks;
 using Kingmaker.RuleSystem;
 using Kingmaker.UnitLogic.Abilities.Blueprints;
@@ -237,6 +239,30 @@ namespace SingingBlade
         // тот переключает только ЦЕЛЬ действий (AbstractWeaponTrigger.RunActions выбирает
         // rule.Initiator или rule.Target), а MaybeCaster в контексте зачарования — всегда
         // носитель оружия, его и видит ContextConditionCasterHasFact.
+        private sealed class LogStormSuppressedAction : GameAction
+        {
+            public override string GetCaption() => "Log Storm of Elysium suppression during Reach for the Stars";
+
+            public override void RunAction()
+            {
+                try
+                {
+                    SingingBladeTelemetry.StormSuppressedCount++;
+                    var text = (string)SingingBladeLocalization.CreateString(L.StormSuppressedLog);
+                    if (!string.IsNullOrEmpty(text))
+                    {
+                        EventBus.RaiseEvent<ILogMessageUIHandler>(h => h.HandleLogMessage(text));
+                    }
+                    SingingBladeTelemetry.Info("Storm", "Lightning suppressed on critical hit because Reach for the Stars is active.");
+                    Main.LogVerbose("Storm of Elysium: lightning suppressed on critical hit because Reach for the Stars is active.");
+                }
+                catch (Exception e)
+                {
+                    Main.LogError("LogStormSuppressedAction.RunAction", e);
+                }
+            }
+        }
+
         private static Conditional LightningUnlessReachingStars()
         {
             return new Conditional
@@ -248,7 +274,7 @@ namespace SingingBlade
                     Conditions = new Condition[] { CasterHasFact(Guids.ReachForStarsBuffGuid, not: true) }
                 },
                 IfTrue = new ActionList { Actions = new GameAction[] { CallLightning() } },
-                IfFalse = new ActionList()
+                IfFalse = new ActionList { Actions = new GameAction[] { new LogStormSuppressedAction() } }
             };
         }
 

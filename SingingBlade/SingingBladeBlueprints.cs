@@ -118,6 +118,10 @@ namespace SingingBlade
             Register(stormPetFeature);
             Register(enchantment);
             Register(item);
+
+            CreateDialogBlueprints();
+            CreateInnkeeperDialogue();
+            CreateStorytellerDialogue();
         }
 
         private static void Register(BlueprintScriptableObject blueprint)

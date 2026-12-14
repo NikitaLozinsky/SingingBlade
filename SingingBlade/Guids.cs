@@ -32,10 +32,118 @@ namespace SingingBlade
         // До 2026-09-26 клинок был +4 (Enhancement4, 783d7d496da6ac44f9511011fc5f1979).
         public const string Enhancement5Enchantment = "bdba267e951851449af552aa9f9e3992";
 
-        // Модель "Несущего веру" (уникальный скимитар) — переиспользуем её визуал
-        // для Поющего клинка вместо дефолтной модели базового типа Scimitar.
+        // Модель "Несущего веру" (уникальный скимитар) — используется как база-шаблон
+        // (шейдер Owlcat, EquipmentOffsets, WeaponParticlesSnapMap) и фолбэк.
         public const string FaithBearerWeaponModel = "64e3b5cf96061074d91f704b6681f70e";
         public const string FaithBearerWeaponSheathModel = "729eb31cff4df02419fa151bcd2049c4";
+
+        // Собственные AssetId для рантайм-инъекции 3D-модели и ножен Поющего клинка (ModModels.cs).
+        public const string SingingBladeWeaponModelGuid = "b7e4c1a892f04d3e9a5c61b82f0d3e41";
+        public const string SingingBladeSheathModelGuid = "c9f5d2b9a3e14e4fa6d72c93e1f4a522";
+
+        // --- Размещение клинка в мире игры: Шахты Колифира (Карточка 05) ---
+        // Ванильная локация ColyphyrDungeon и её нижний уровень ColyphyrDungeon_LowerLevels (4-й акт).
+        public const string ColyphyrDungeonArea = "c876d5303f4a19f4a80b0cc9b313db6f";
+        public const string ColyphyrLowerLevelsAreaPart = "1e169de6350bdec4b8f1e6150ea7780d";
+        // Ванильная раса кицунэ (Blueprints/Races/KitsuneRace.jbp) — для расовой реактивности в диалоге.
+        public const string KitsuneRace = "fd188bb7bb0002e49863aec93bfb9d99";
+
+        // Новые GUID сюжетного диалога находки клинка в камне (проверены на коллизии).
+        public const string FindDialogGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b2001";
+        public const string FindCueIntroGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b2002";
+        // Отработанный GUID (ранее вступительная реплика кицунэ; перенесена на осмотр ножен):
+        // FindCueIntroKitsuneGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b200e";
+        public const string FindCueIntroPart2Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b200f";
+        public const string FindCueArcanaSuccessGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b2003";
+        public const string FindCueArcanaSuccessPart2Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b2010";
+        public const string FindCueArcanaFailGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b2004";
+        public const string FindCueScabbardGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b2005";
+        public const string FindCueScabbardPart2Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b2011";
+        public const string FindCueScabbardKitsuneGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b2012";
+        public const string FindCueAzataGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b2006";
+        public const string FindCueAzataPart2Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b2013";
+        public const string FindCueClaimGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b2007";
+        public const string FindCheckArcanaGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b2008";
+        public const string FindAnswerArcanaGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b2009";
+        public const string FindAnswerScabbardGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b200a";
+        public const string FindAnswerAzataGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b200b";
+        public const string FindAnswerPullGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b200c";
+        public const string FindAnswerLeaveGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b200d";
+
+        // --- Трактирщик Бургаз в «Не повезло» (Нижний город Алушиньярры, Карточка 15) ---
+        // Главный хаб-список ответов диалога Innkeeper_MainDialogue (AnswersList_0003.jbp)
+        // и его реплика «Покажи свой товар» (Answer_0004.jbp), перед которой вставляем наш вопрос.
+        public const string BadLuckInnkeeperMainAnswersList = "772496e11e1b6804da503d2883417f97";
+        public const string BadLuckInnkeeperTradeAnswer = "08545384e196b6f42899b2bc563a3baf";
+
+        // Новые GUID ветки слуха о безымянном поющем артефакте (проверены на коллизии).
+        public const string InnkeeperAnswerAskRumorGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b3001";
+        public const string InnkeeperCueOfferGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b3002";
+        public const string InnkeeperCueOfferPart2Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b300f";
+        public const string InnkeeperAnswerPayGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b3003";
+        public const string InnkeeperAnswerDeclineGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b3004";
+        public const string InnkeeperCueDeclineGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b3005";
+        public const string InnkeeperCueRumorGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b3006";
+        public const string InnkeeperCueRumorPart2Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b3010";
+        public const string InnkeeperAnswerReplyThanksGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b3007";
+        public const string InnkeeperAnswerReplyThatsItGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b3008";
+        public const string InnkeeperAnswerReplyShittyGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b3009";
+        public const string InnkeeperAnswerReplyRefundGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b300a";
+        public const string InnkeeperCueReplyThanksGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b300b";
+        public const string InnkeeperCueReplyThatsItGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b300c";
+        public const string InnkeeperCueReplyShittyGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b300d";
+        public const string InnkeeperCueReplyRefundGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b300e";
+
+        // --- Сказитель: история «Поющего клинка» от лица капитана Ирвен (Карточка 16) ---
+        // Подменю показа реликвий в StoryTeller_MainDialogue (AnswersList_0038.jbp)
+        // и его выходная реплика «У нас есть более важные дела» (Answer_0041.jbp).
+        public const string StorytellerRelicsAnswersList = "52a8543ea42796145ac8351f841df345";
+        public const string StorytellerRelicsExitAnswer = "a92f7e9aa8fb47c48bb1fae11669b6b0";
+
+        // Новые GUID интерактивной ветки Сказителя от лица капитана Ирвен (проверены на коллизии).
+        public const string StorytellerAnswerShowBladeGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b4001";
+        // Акт I: Ночной торг и «Белый Ястреб»
+        public const string StorytellerCueAct1_1Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b4002";
+        // Отработанный GUID (бывшая заглушка StorytellerCueVisionStubGuid — не переиспользуем):
+        // StorytellerCueVisionStubGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b4003";
+        public const string StorytellerCueFinalThanksGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b4004";
+        public const string StorytellerCueAct1_2Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b4005";
+        public const string StorytellerAns1DealGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b4006";
+        public const string StorytellerCue1DealGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b4007";
+        public const string StorytellerAns1MeetGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b4008";
+        public const string StorytellerCue1Meet1Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b4009";
+        public const string StorytellerCue1Meet2Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b400a";
+        public const string StorytellerAns1NextGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b400b";
+        // Акт II: Седьмая ночь и обожжённые ладони
+        public const string StorytellerCueAct2_1Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b400c";
+        public const string StorytellerCueAct2_2Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b400d";
+        public const string StorytellerAns2WhyGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b400e";
+        public const string StorytellerCue2Why1Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b400f";
+        public const string StorytellerCue2Why2Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b4010";
+        public const string StorytellerAns2DoorGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b4011";
+        public const string StorytellerCue2Door1Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b4012";
+        public const string StorytellerCue2Door2Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b4013";
+        public const string StorytellerAns2NextGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b4014";
+        // Акт III: Чёрный берег Ишиара, последняя песня и финал
+        public const string StorytellerCueAct3_1Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b4015";
+        public const string StorytellerCueAct3_2Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b4016";
+        public const string StorytellerCueAct3_3Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b4017";
+        public const string StorytellerCueAct3_4Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b4018";
+        public const string StorytellerCueAct3ExitGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b4019";
+        public const string StorytellerAnsFinalFutureGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b401a";
+        public const string StorytellerCueFinalFuture1Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b401b";
+        public const string StorytellerCueFinalFuture2Guid = "4e8a1c3f7b2d49a18e5c3d9a1f6b401c";
+        public const string StorytellerAnsFinalAzataGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b401d";
+        public const string StorytellerCueFinalAzataGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b401e";
+        public const string StorytellerAnsFinalThanksGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b401f";
+
+        // --- Визуальные FX (Карточки 07 и 14) ---
+        // Отработанный GUID (ранняя итерация на ванильном Radiant WeaponFxPrefab; заменена
+        // собственным уникальным процедурным звёздным эффектом StarlightBladeVfx.cs):
+        // ReachForStarsWeaponFxEnchantmentGuid = "4e8a1c3f7b2d49a18e5c3d9a1f6b5001";
+        // Ванильный FxOnStart от Spells/Level1/FaerieFireBuff.jbp — деликатная звёздная пыльца
+        // для основания воткнутого меча в Шахтах Колифира (уничтожается вместе с корнем святилища).
+        public const string ShrineAmbientAuraFx = "3cf209e5299921349a1c159f35cfa369";
 
         // Сам предмет "Несущий веру" — берём у него иконку для нашего скимитара.
         public const string FaithBearerItem = "372aae7b04ff4dd438ef3a8f881d5b17";

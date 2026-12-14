@@ -71,14 +71,9 @@ namespace SingingBlade
             Reflect.Set(item, "m_FlavorText", SingingBladeLocalization.CreateString(L.ItemFlavorText));
             Reflect.Set(item, "m_NonIdentifiedNameText", new LocalizedString());
             Reflect.Set(item, "m_NonIdentifiedDescriptionText", new LocalizedString());
-            // Иконка не задавалась вовсе -> движок молча подставлял дефолтную иконку
-            // скимитара. Не резолвим Unity Sprite вручную по guid+fileid (для m_Icon
-            // это прямая ссылка на объект Sprite, а не строковый BlueprintReference) —
-            // проще и надёжнее одолжить уже загруженный Icon у Faith Bearer.
-            // Своя картинка здесь НЕ используется сознательно: предмет переиспользует
-            // визуал "Несущего веру" целиком — и модель, и иконку, — чтобы они не
-            // разъезжались между собой. Свои иконки только у баффов и способностей.
-            Reflect.Set(item, "m_Icon", ItemIcon(Guids.FaithBearerItem));
+            // Собственная иконка «Поющего клинка» под выбранный вариант модели (Вариант A,
+            // Вариант B со струнами или ванильная иконка Faith Bearer).
+            Reflect.Set(item, "m_Icon", ResolveItemIconForCurrentVariant());
             Reflect.Set(item, "m_Cost", 100000);
             Reflect.Set(item, "m_Weight", 4.0f);
             Reflect.Set(item, "m_Type", Reflect.Ref<BlueprintWeaponTypeReference>(Guids.ScimitarWeaponType));
@@ -126,8 +121,50 @@ namespace SingingBlade
             Reflect.Set(visualParameters, "m_WeaponModel", new PrefabLink { AssetId = Guids.FaithBearerWeaponModel });
             Reflect.Set(visualParameters, "m_WeaponSheathModelOverride", new PrefabLink { AssetId = Guids.FaithBearerWeaponSheathModel });
             Reflect.Set(item, "m_VisualParameters", visualParameters);
+            WeaponVisuals = visualParameters;
 
             return item;
+        }
+
+        // Ссылка на наш экземпляр WeaponVisualParameters для точечной подмены
+        // 3D-модели и ножен через не-generic патч WeaponVisualParameters.Model / SheathModel.
+        internal static WeaponVisualParameters WeaponVisuals { get; private set; }
+
+        private static ContextActionSkillCheck _songSkillCheck;
+
+        // Обновляет настраиваемые параметры уже собранных блюпринтов (вызывается при
+        // изменении настроек в окне UMM). Меняет только рантайм-поле CustomDC на
+        // блюпринте зачарования и иконку предмета под выбранный вариант 3D-модели.
+        public static void ApplySettings()
+        {
+            if (_songSkillCheck != null)
+            {
+                _songSkillCheck.CustomDC = Main.Settings?.GetClampedSongMobilityDC() ?? Settings.DefaultSongMobilityDC;
+            }
+            ApplyVisualVariantIcon();
+        }
+
+        public static void ApplyVisualVariantIcon()
+        {
+            var item = ResourcesLibrary.TryGetBlueprint<BlueprintItemWeapon>(Guids.ItemGuid);
+            if (item != null)
+            {
+                Reflect.Set(item, "m_Icon", ResolveItemIconForCurrentVariant());
+            }
+        }
+
+        private static Sprite ResolveItemIconForCurrentVariant()
+        {
+            var variant = Main.Settings?.ModelVariant ?? WeaponModelVariant.CustomA;
+            switch (variant)
+            {
+                case WeaponModelVariant.CustomB:
+                    return ItemIcon(Guids.FaithBearerItem, ModIcons.ItemHarp);
+                case WeaponModelVariant.Vanilla:
+                    return ItemIcon(Guids.FaithBearerItem);
+                default:
+                    return ItemIcon(Guids.FaithBearerItem, ModIcons.Item);
+            }
         }
 
         // ----------------------------------------------------------------
@@ -171,10 +208,11 @@ namespace SingingBlade
                 Stat = StatType.SkillMobility,
                 CheckForCaster = true,
                 UseCustomDC = true,
-                CustomDC = 40,
+                CustomDC = Main.Settings?.GetClampedSongMobilityDC() ?? Settings.DefaultSongMobilityDC,
                 Success = new ActionList { Actions = new GameAction[] { castAbility, markSungThisRound, spawnAureole } },
                 Failure = new ActionList()
             };
+            _songSkillCheck = singChance;
 
             // Не больше одной СПЕТОЙ песни за раунд, даже если в серии ударов несколько
             // критов подряд — иначе полноценная атака могла бы наложить бафф/эхо-урон
